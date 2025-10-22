@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AllRecipy",
+  "description": "A web app to discover recipes, generate meal plans, explore cooking resources, and chat with an AI-powered cooking assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
